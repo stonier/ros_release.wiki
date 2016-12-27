@@ -3,11 +3,11 @@
 * [[Indigo :: 3rd Party Debs]]
 * [[Indigo :: First Time Release]]
 * [[Indigo :: Migrating]]
-* [[General :: Rolling Debs]] - package building locally.
+* [[General :: Rolling Debs]]
 
 ### Deb Repositories
 
-Sometimes you want to grab the absolutely latest builds instead of the 2-4 week rotated releases. Change the apt-get repository to use the **shadow repository**
+For when you want to grab the absolutely latest builds instead of the 2-4 week rotated releases, change the apt-get repository to use the **shadow repository**
 
 > deb http://packages.ros.org/ros-shadow-fixed/ubuntu xenial main
 
