@@ -15,11 +15,7 @@ To switch back to the main:
 
 > deb http://packages.ros.org/ros/ubuntu xenial main
 
-### Debian Status Tables
-
-> http://repositories.ros.org/status_page/
-
-> http://repositories.ros.org/status_page/
+### Build Farm Status
 
 * [Index](http://repositories.ros.org/status_page/)
 * [Kinetic](http://repositories.ros.org/status_page/ros_kinetic_default.html)
