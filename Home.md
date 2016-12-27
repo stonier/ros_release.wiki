@@ -3,7 +3,7 @@
 * [[Indigo :: 3rd Party Debs]]
 * [[Indigo :: Rolling Debs]]
 * [[Indigo :: First Time Release]]
-* [[Indigo :: Hydro to Indigo to Jade]]
+* [[Indigo :: Migrating]]
 * [[General :: Rolling Debs]] - package building locally.
 
 ### Deb Repositories
