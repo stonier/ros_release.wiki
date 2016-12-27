@@ -7,11 +7,7 @@
 * [[Hydro :: Release]]
 * [[Hydro :: First Time Release]]
 * [[Hydro :: Local Builds]] - doing prereleases and package building locally.
-* [[Groovy :: Wet Release]] - catkin stacks.
-* [[Groovy :: Dry Release]]
-* [[Fuerte :: Release]]
 * [[Rosdep]]
-* [[Index]]
 
 ### Deb Repositories
 
