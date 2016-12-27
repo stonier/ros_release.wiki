@@ -6,7 +6,7 @@
 * [[Indigo :: Hydro to Indigo to Jade]]
 * [[Hydro :: Release]]
 * [[Hydro :: First Time Release]]
-* [[Local Builds]] - package building locally.
+* [[Rolling Debs]] - package building locally.
 
 ### Deb Repositories
 
