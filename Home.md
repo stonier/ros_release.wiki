@@ -7,7 +7,6 @@
 * [[Hydro :: Release]]
 * [[Hydro :: First Time Release]]
 * [[Hydro :: Local Builds]] - doing prereleases and package building locally.
-* [[Rosdep]]
 
 ### Deb Repositories
 
