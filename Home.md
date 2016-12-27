@@ -17,6 +17,9 @@ To switch back to the main:
 
 ### Debian Status Tables
 
+> http://repositories.ros.org/status_page/
+> http://repositories.ros.org/status_page/
+
 * [Index](http://repositories.ros.org/status_page/)
 * [Kinetic](http://repositories.ros.org/status_page/ros_kinetic_default.html)
 * [Jade](http://repositories.ros.org/status_page/ros_jade_default.html)
